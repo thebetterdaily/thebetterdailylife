@@ -1,27 +1,27 @@
 # The Better Daily Life
 
-The website for **thebetterdailylife.com** — an initiative for getting 1% better every day through continuous learning. Includes a podcast section, a newsletter section, and a free **Financial Education** hub (Google sign-in + interactive money tools).
+The website for **thebetterdailylife.com**.
 
 ## Files
 ```
-index.html            ← the whole website (one file)
-functions/subscribe.js ← serverless function: subscribes Google sign-ins to Beehiiv
-README.md
+index.html             the home page (redesigned Dec 2026)
+families/index.html    the family money hub: calculator, lessons, quiz, investing lab
+functions/join.js      newsletter signup from the home page (email -> Beehiiv)
+functions/subscribe.js newsletter opt-in for Google sign-ins in the hub
+functions/auth.js      hub accounts
+functions/market.js    hub market data
+functions/portfolio.js hub virtual portfolios
 ```
 
+## How the home page stays current
+- Latest episodes, the "play the latest episode" button and the season bars are read
+  from the Buzzsprout feed each time the page loads. Publishing an episode updates the site.
+- If the feed cannot be reached, a built-in list of episodes shows instead.
+- The five "small shifts" are written in the script at the bottom of `index.html`.
+
 ## Hosting
-Deployed free on **Cloudflare Pages** (connected to this GitHub repo). Every commit
-auto-deploys in about a minute.
-
-## Setup
-See **SETUP-GUIDE** for click-by-click instructions: deploying, connecting the domain,
-turning on Google sign-in, and wiring up the Beehiiv newsletter.
-
-## What you edit
-- `index.html` → paste your **Google Client ID**, your **Buzzsprout** player embed, and your **Beehiiv** signup embed (all clearly marked with comments).
-- Cloudflare dashboard → environment variables for the secret **Beehiiv API key**.
+Cloudflare Pages, connected to the GitHub repo. Every commit to `main` deploys in about a minute.
+`/join` uses the same Cloudflare secrets as `/subscribe`: `BEEHIIV_API_KEY` and `BEEHIIV_PUBLICATION_ID`.
 
 ## Note
-Financial figures are educational estimates using virtual money and steady average
-returns to illustrate compounding. Real investments rise and fall and can lose value.
-For learning only — not financial advice.
+Figures in the family hub are educational estimates using virtual money. Not financial advice.
