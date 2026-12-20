@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /join
+Disallow: /auth
+Disallow: /subscribe
+Disallow: /portfolio
+Disallow: /market
 
 Sitemap: https://thebetterdailylife.com/sitemap.xml
