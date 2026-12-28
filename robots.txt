@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /join
+Disallow: /question
 Disallow: /auth
 Disallow: /subscribe
 Disallow: /portfolio

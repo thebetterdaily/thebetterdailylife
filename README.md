@@ -6,6 +6,8 @@ The website for **thebetterdailylife.com**.
 ```
 index.html             the home page (redesigned Dec 2026)
 families/index.html    the family money hub: calculator, lessons, quiz, investing lab
+ask/index.html         the Ask page: 72 prepared answers, matched in the visitor's browser (no AI, no cost)
+functions/question.js  "Send to Prashant" form on the Ask page (question -> email)
 functions/join.js      newsletter signup from the home page (email -> Beehiiv)
 functions/subscribe.js newsletter opt-in for Google sign-ins in the hub
 functions/auth.js      hub accounts
@@ -18,6 +20,12 @@ functions/portfolio.js hub virtual portfolios
   from the Buzzsprout feed each time the page loads. Publishing an episode updates the site.
 - If the feed cannot be reached, a built-in list of episodes shows instead.
 - The five "small shifts" are written in the script at the bottom of `index.html`.
+
+## The Ask page
+Every answer is one entry in the list `T` near the bottom of `ask/index.html`. Change the words there.
+An answer links to its episode as soon as that episode has a page in `episodes/`.
+`/question` needs `RESEND_API_KEY` and `RESEND_FROM` (the same ones password resets use). Questions go to
+hello@thebetterdailylife.com, or to `ASK_TO` if that is set.
 
 ## Hosting
 Cloudflare Pages, connected to the GitHub repo. Every commit to `main` deploys in about a minute.
