@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://thebetterdailylife.com/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://thebetterdailylife.com/ask/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://thebetterdailylife.com/episodes/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://thebetterdailylife.com/episodes/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://thebetterdailylife.com/families/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://thebetterdailylife.com/episodes/ep-01-the-scan-that-changes-everything</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://thebetterdailylife.com/episodes/ep-02-too-much-on-your-plate-triage-it-like-a-doctor</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -32,4 +32,6 @@
   <url><loc>https://thebetterdailylife.com/episodes/ep-26-why-being-too-focused-makes-you-miss-what-matters</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://thebetterdailylife.com/episodes/ep-27-how-to-make-good-decisions-when-you-cant-know-everything</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://thebetterdailylife.com/episodes/ep-28-how-to-learn-from-your-mistakes-without-attacking-yourself</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thebetterdailylife.com/episodes/ep-29-smart-people-still-make-mistakes-here-is-what-to-do-next</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thebetterdailylife.com/episodes/ep-30-why-youre-still-tired-after-a-day-off</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
