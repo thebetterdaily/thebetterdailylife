@@ -40,15 +40,16 @@ pages = {int(re.search(r"ep-(\d+)-", p)[1]): p for p in glob.glob("episodes/ep-*
 last = max(pages)
 if sys.argv[1:] == ["--next"]:
     print(last + 1)
+    print(f'Look for a public video whose title ends in "| Ep {last + 1}" or starts with "Ep {last + 1} |".')
     sys.exit()
 if len(sys.argv) != 2:
     sys.exit(__doc__)
 
 d = json.loads(read(sys.argv[1]))
-m = re.fullmatch(r"\s*(.+?)\s*\|\s*Ep\.?\s*(\d+)\s*", d["title"])
+m = re.fullmatch(r"\s*(?P<t>.+?)\s*\|\s*Ep\.?\s*(?P<n>\d+)\s*", d["title"]) or re.fullmatch(r"\s*Ep\.?\s*(?P<n>\d+)\s*\|\s*(?P<t>.+?)\s*", d["title"])
 if not m:
-    stop('the video title does not end in "| Ep N": ' + d["title"])
-title, num = m[1], int(m[2])
+    stop('the video title has no "| Ep N" at the end or "Ep N |" at the start: ' + d["title"])
+title, num = m["t"], int(m["n"])
 if num != last + 1:
     stop(f"this is episode {num}, but the next page needed is episode {last + 1}")
 vid = d["videoId"]
