@@ -8,7 +8,9 @@ index.html             the home page (redesigned Dec 2026)
 families/index.html    the family money hub: calculator, lessons, quiz, investing lab
 ask/index.html         the Ask page: 72 prepared answers, matched in the visitor's browser (no AI, no cost)
 functions/question.js  "Send to Prashant" form on the Ask page (question -> email)
-functions/join.js      newsletter signup from the home page (email -> Beehiiv)
+functions/join.js      newsletter signup from the home page and episode pages (email -> Beehiiv)
+episodes/letter.js     the signup box on every episode page
+share.jpg              picture shown when a page is shared (1200 x 630)
 functions/subscribe.js newsletter opt-in for Google sign-ins in the hub
 functions/auth.js      hub accounts
 functions/market.js    hub market data

@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Function: POST /join
  * ------------------------------------------------------------
- * Newsletter signup for the home page. Takes an email address and
+ * Newsletter signup for the home page and episode pages. Takes an email address and
  * subscribes it to the Beehiiv newsletter.
  *
  * Uses the same secrets as /subscribe, set in the Cloudflare dashboard:
@@ -60,7 +60,7 @@ export async function onRequestPost(context) {
           reactivate_existing: true,
           send_welcome_email: true,
           utm_source: "thebetterdailylife",
-          utm_medium: "home-page",
+          utm_medium: body.from === "episode" ? "episode-page" : "home-page",
           referring_site: "thebetterdailylife.com",
         }),
       }

@@ -38,8 +38,15 @@ h2{margin:34px 0 10px;font-size:19px}
 ul{padding-left:22px}li{margin:6px 0}
 .pn{display:flex;justify-content:space-between;gap:16px;margin:44px 0;padding-top:22px;border-top:1px solid #CFD9D1;font-weight:600;font-size:15px}
 .pn a{text-decoration:none;color:var(--ink);max-width:48%}
-.letter{background:var(--ink);color:var(--paper);border-radius:14px;padding:26px;margin:0 0 40px}
+.letter{position:relative;background:var(--ink);color:var(--paper);border-radius:14px;padding:26px;margin:40px 0}
 .letter a{color:var(--accent);font-weight:600}
+.letter label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.letter .row{display:flex;flex-wrap:wrap;gap:10px}
+.letter .row input{flex:1 1 240px;min-width:0;min-height:50px;padding:0 18px;border-radius:999px;border:0;background:var(--paper);font:inherit;color:var(--ink)}
+.letter .row button{min-height:50px;padding:0 26px;border-radius:999px;border:0;background:var(--accent);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.letter input:focus-visible,.letter button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#joinMsg{margin:12px 0 0;font-weight:600}
+#joinMsg:empty{display:none}
 footer{padding:26px 0 50px;font-size:14px;color:var(--muted)}
 .list a{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-top:1px solid #CFD9D1;text-decoration:none;color:var(--ink)}
 .list .n{font-family:'DM Serif Display',serif;font-style:italic;font-size:26px;color:var(--green);width:40px;flex:none}
@@ -73,9 +80,14 @@ footer{padding:26px 0 50px;font-size:14px;color:var(--muted)}
 </ul>
 <p>Answer the question you were sent with. Then lift your eyes and read the whole image.</p>
 <p>Part 1 of 4 in The Diagnostic Mind series.</p>
+<form class="letter" id="letter" action="https://thebetterdaily.beehiiv.com/subscribe"><p style="margin:0 0 8px;font-family:'DM Serif Display',serif;font-size:26px">The two-minute letter</p><p style="margin:0 0 16px">One idea from each episode, in your inbox every week. Free.</p>
+<label for="em">Your email</label>
+<div class="row"><input id="em" type="email" autocomplete="email" placeholder="you@example.com" required><button type="submit">Send it to me</button></div>
+<input id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<p id="joinMsg" role="status"></p></form>
 <div class="pn"><a href="/episodes/ep-25-why-waiting-is-sometimes-the-smartest-decision">&larr; Ep 25: Why Waiting Is Sometimes the Smartest Decision</a><a href="/episodes/ep-27-how-to-make-good-decisions-when-you-cant-know-everything" style="text-align:right">Ep 27: How to Make Good Decisions When You Can&#x27;t Know Everything &rarr;</a></div>
-<div class="letter"><p style="margin:0 0 8px;font-family:'DM Serif Display',serif;font-size:26px">The two-minute letter</p><p style="margin:0">One idea from each episode, in your inbox every week. <a href="https://thebetterdaily.beehiiv.com">Get the letter</a></p></div>
 <footer>The Better Daily Podcast with Dr. Prashant Nagpal. Small shifts. Big life.<br>Views are my own and do not represent my employer.</footer>
 </div>
+<script src="/episodes/letter.js" defer></script>
 </body>
 </html>
