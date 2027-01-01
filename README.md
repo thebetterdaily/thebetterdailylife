@@ -29,6 +29,11 @@ An answer links to its episode as soon as that episode has a page in `episodes/`
 `/question` needs `RESEND_API_KEY` and `RESEND_FROM` (the same ones password resets use). Questions go to
 hello@thebetterdailylife.com, or to `ASK_TO` if that is set.
 
+## Adding an episode page
+`tools/add_episode.py` builds the page for the next episode from its YouTube title and description, and links it
+from the page before it, the episode list, the sitemap and the Ask page. Instructions are at the top of the file.
+The weekly publishing task runs it for every new episode on YouTube.
+
 ## Hosting
 Cloudflare Pages, connected to the GitHub repo. Every commit to `main` deploys in about a minute.
 `/join` uses the same Cloudflare secrets as `/subscribe`: `BEEHIIV_API_KEY` and `BEEHIIV_PUBLICATION_ID`.
